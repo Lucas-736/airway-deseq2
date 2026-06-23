@@ -49,11 +49,24 @@ Outputs are written to:
 
 ## Results
 
-DESeq2 identifies on the order of a couple of thousand significant DEGs at
-`padj < 0.05` (the exact counts are written to `results/summary.txt` when you
-run the script). Enrichment of the up-regulated genes recovers
-glucocorticoid / hormone-response and inflammation-related pathways, consistent
-with the known biology of dexamethasone.
+Of **22,369** tested genes (8 samples), DESeq2 identifies **4,030** significant
+DEGs at `padj < 0.05` — **2,208 up-regulated** and **1,822 down-regulated** by
+dexamethasone (see [`results/summary.txt`](results/summary.txt)). Full tables:
+[`DESeq2_all_genes.csv`](results/DESeq2_all_genes.csv),
+[`DESeq2_significant_DEGs.csv`](results/DESeq2_significant_DEGs.csv).
+
+| PCA | Volcano |
+|-----|---------|
+| ![PCA](figures/PCA.png) | ![Volcano](figures/volcano.png) |
+
+| Top-DEG boxplots | GO enrichment |
+|------------------|---------------|
+| ![Boxplots](figures/top_DEG_boxplots.png) | ![GO](figures/enrichment_GO_BP.png) |
+
+Enrichment of the DEGs (enrichR) recovers cell-migration, receptor
+tyrosine-kinase signalling, collagen/extracellular-matrix organisation and
+inflammation-related pathways — consistent with the known anti-inflammatory and
+remodelling effects of glucocorticoids on airway smooth muscle.
 
 ## Tech stack
 

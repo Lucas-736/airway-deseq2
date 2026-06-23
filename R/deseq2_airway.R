@@ -49,7 +49,7 @@ library(RColorBrewer)
 library(AnnotationDbi)
 library(org.Hs.eg.db)
 
-})
+}))
 
 # Output directories (relative to repo root)
 dir.create("results", showWarnings = FALSE)

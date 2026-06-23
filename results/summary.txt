@@ -1,0 +1,7 @@
+Dataset: airway (GSE52778)
+Design: ~ cell + dex
+Samples: 8
+Genes tested: 22369
+Significant DEGs (padj < 0.05): 4030
+  up-regulated: 2208
+  down-regulated: 1822
